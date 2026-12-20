@@ -293,17 +293,17 @@
     "url": "https://nikas.arash-hatami.ir",
     "icon": "https://icons.duckduckgo.com/ip3/nikas.arash-hatami.ir.ico",
     "slug": "comment-server",
-    "status": "down",
-    "uptime": "93.99%",
-    "uptimeDay": "99.97%",
-    "uptimeWeek": "100.00%",
-    "uptimeMonth": "100.00%",
-    "uptimeYear": "72.10%",
+    "status": "up",
+    "uptime": "93.97%",
+    "uptimeDay": "61.93%",
+    "uptimeWeek": "94.56%",
+    "uptimeMonth": "98.75%",
+    "uptimeYear": "72.00%",
     "time": 3841,
-    "timeDay": 8112,
-    "timeWeek": 2705,
-    "timeMonth": 1398,
-    "timeYear": 4740,
+    "timeDay": 5734,
+    "timeWeek": 2513,
+    "timeMonth": 1385,
+    "timeYear": 4730,
     "dailyMinutesDown": {
       "2025-12-30": 19,
       "2026-01-17": 1309,
@@ -423,7 +423,7 @@
       "2026-10-14": 1440,
       "2026-10-13": 1440,
       "2026-10-12": 276,
-      "2026-12-20": 0
+      "2026-12-20": 548
     }
   },
   {
